@@ -115,13 +115,13 @@ http://html5please.com/
 
 # Parallax 
 
-Libs:
+## Libs:
 
 Stellar 
 http://markdalgleish.com/projects/stellar.js/
 
 
-Cases:
+## Cases:
 
 HQ
 http://www.soul-reaper.com/
@@ -218,7 +218,6 @@ https://openexchangerates.org/signup/free
 
 Mobile Payments
 https://stripe.com/
-
 
 
 
