@@ -1,8 +1,4 @@
-
-
-
-
-E-Commerce
+# E-Commerce
 
 Number, money and currency formatting
 http://openexchangerates.github.io/accounting.js/
