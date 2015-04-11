@@ -23,14 +23,14 @@ https://github.com/elclanrs/jq-idealforms
 
 
 
-JavaScript
+# JavaScript
 
 JSFIDDLE
 http://jsfiddle.net/
 
 
 
-jQuery
+# jQuery
 
 API
 http://api.jquery.com/
@@ -46,12 +46,12 @@ http://robflaherty.github.io/jquery-annotated-source/docs/01-core.html
 
 
 
-RequireJS 
+# RequireJS 
+
+...
 
 
-
-
-Backbone.js
+# Backbone.js
 
 http://backbonejs.org/
 
@@ -75,7 +75,7 @@ http://backbonejs.org/docs/backbone.html
 
 
 
-Angular
+# Angular
 
 https://angularjs.org/	
 
@@ -87,7 +87,7 @@ https://angular-ui.github.io/
 
 
 
-HTML + CSS Productivity
+# HTML + CSS Productivity
 
 Google Web Starter Kit
 https://developers.google.com/web/starter-kit/
@@ -106,14 +106,14 @@ http://modernizr.com/
 
 
 
-Compatibility Chceck
+# Compatibility Chceck
 
 HTML5 Please
 http://html5please.com/
 
 
 
-Parallax 
+# Parallax 
 
 Libs:
 
@@ -131,7 +131,7 @@ http://www.smashingmagazine.com/2011/07/12/behind-the-scenes-of-nike-better-worl
 
 
 
-Standalone and Live IDEs / Editors
+# Standalone and Live IDEs / Editors
 
 Sublime Text
 
@@ -170,7 +170,7 @@ http://codepen.io/pen
 
 
 
-Responsive
+# Responsive
 
 Responsive Images Community Group
 http://responsiveimages.org/
@@ -183,7 +183,7 @@ http://mediaqueri.es/
 
 
 
-Mobile
+# Mobile
 
 
 Ionic 
@@ -209,7 +209,7 @@ https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/
 
 
 
-APIs
+# APIs
 
 currency conversion
 
