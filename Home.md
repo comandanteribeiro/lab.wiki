@@ -142,7 +142,7 @@ https://packagecontrol.io/installation
 
 Tutoriais
 http://sublimetextdicas.com.br/
-
+livro Sublime Text dicas: https://s3-sa-east-1.amazonaws.com/sublimetextdicas/ebook-guia-rapido-www.sublimetextdicas.com.br.pdf
 
 Adobe Brackets
 http://brackets.io/
