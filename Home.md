@@ -1,4 +1,57 @@
 
+
+# PHP
+
+## Zend Framework 
+
+vs 2.4
+http://framework.zend.com/blog/zend-framework-2-4-0-released.html
+
+Zend Framework / Zend on YouTube
+https://www.youtube.com/playlist?list=PLCYlUTOY-57U3BlvsxEWzdmh_f7HHSAZu
+
+API
+http://framework.zend.com/apidoc/2.4/
+
+User Guide
+http://framework.zend.com/manual/current/en/user-guide/overview.html
+
+## PT-BR
+
+Model + Skeleton + Abstração
+https://www.zf2.com.br/video-aulas/teste-drive/curso-projeto-ecommerce-zendframework-2-e-doctrine-2
+
+Video aula wfcreations
+https://www.youtube.com/playlist?list=PLwlysxDPhB-8kX8c_157yl1d_L1wPaV2o
+
+# Magento
+
+Enterprise_Edition_User_Guide
+http://merch.docs.magento.com/ee/user_guide/Magento_Enterprise_Edition_User_Guide.html
+
+Quick Start (video aula free)
+http://magento.com/training/catalog/0220-magento-u#.VSwuJ13F-mw
+
+Magento Developper Guide HOWTO
+http://www.pierrefay.com/magento-developper-guide-howto-tutorial-5
+
+Magento Extension Developers Guide
+http://info.magento.com/rs/magentocommerce/images/Magento-Extension-Developers-Guide-v1.0.pdf
+
+Magento Design Guide
+http://info.magento.com/rs/magentocommerce/images/MagentoDesignGuide.pdf
+
+API
+http://www.magentocommerce.com/api/soap/introduction.html
+
+## PT-BR
+Temas em Magento
+https://www.youtube.com/watch?v=O3WsUq1QGWc&list=PLK_jYDfKeZx2ul-8_gm8qM-IUSoM8uuJN
+
+Magento / vejaeaprenda
+https://www.youtube.com/playlist?list=PL_310STcm71Eb8ZmlH9uPOELTeI4jmdD1
+
+
 # E-Commerce
 
 Number, money and currency formatting
@@ -22,7 +75,22 @@ http://jqueryui.com/droppable/
 Ideal Forms
 https://github.com/elclanrs/jq-idealforms
 
+# Amazon
+
+## S3
+http://aws.amazon.com/pt/documentation/s3/
+
+https://github.com/aws/aws-sdk-php/releases/tag/2.7.24
+
+http://docs.aws.amazon.com/aws-sdk-php/v2/guide/service-s3.html#saving-objects-to-a-file
+
+http://docs.aws.amazon.com/aws-sdk-php/v2/guide/service-s3.html#uploading-large-files-using-multipart-uploads
+
+
 # JavaScript
+
+JavaScript Weekly
+http://javascriptweekly.com/
 
 JSFIDDLE
 http://jsfiddle.net/
@@ -43,7 +111,7 @@ http://robflaherty.github.io/jquery-annotated-source/docs/01-core.html
 
 # RequireJS 
 
-...
+http://requirejs.org/docs/start.html
 
 # Backbone.js
 
